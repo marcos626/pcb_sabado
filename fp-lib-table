@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "pcb_sabado")(type "KiCad")(uri "E:/OneDrive - UTNLaRioja/Curso Electronica II/KiCAD/pcb_sabado")(options "")(descr ""))
+  (lib (name "DC_conn")(type "KiCad")(uri "E:/OneDrive - UTNLaRioja/Curso Electronica II/KiCAD/Modulos/DC_conn.pretty")(options "")(descr ""))
+  (lib (name "Resistencias")(type "KiCad")(uri "${KIPRJMOD}/Resistencias.pretty")(options "")(descr ""))
+)

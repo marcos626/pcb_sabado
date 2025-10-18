@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "sw_push")(type "KiCad")(uri "${KIPRJMOD}/sw_push.kicad_sym")(options "")(descr ""))
+)
