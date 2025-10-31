@@ -1,4 +1,4 @@
-44434309153506386
+44437831910484898
 Arduino nano large pads
 Arduino_Nano_Socket_LP
 https://docs.arduino.cc/hardware/nano
@@ -165717,6 +165717,13 @@ TO-264-5 Vertical RM 3.81mm
 0
 5
 5
+PinSockets
+PinSocket_1x10_P2.54mm_Vertical
+Through hole straight socket strip, 1x10, 2.54mm pitch, single row (from Kicad 4.0.7), script generated
+Through hole socket strip THT 1x10 2.54mm single row
+0
+10
+10
 Potentiometer_SMD
 Potentiometer_ACP_CA6-VSMD_Vertical
 Potentiometer, vertical, ACP CA6-VSMD, http://www.acptechnologies.com/wp-content/uploads/2017/06/01-ACP-CA6.pdf
@@ -177771,6 +177778,13 @@ igbt diode module
 0
 25
 25
+USB-Marcos
+USB_A_Molex_67643_Horizontal
+USB type A, Horizontal, https://www.molex.com/pdm_docs/sd/676433910_sd.pdf
+USB_A Female Connector receptacle
+0
+6
+5
 Valve
 Valve_ECC-83-1
 Valve ECC-83-1 round pins

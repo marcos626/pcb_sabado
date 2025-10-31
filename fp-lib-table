@@ -4,4 +4,6 @@
   (lib (name "DC_conn")(type "KiCad")(uri "E:/OneDrive - UTNLaRioja/Curso Electronica II/KiCAD/Modulos/DC_conn.pretty")(options "")(descr ""))
   (lib (name "Resistencias")(type "KiCad")(uri "${KIPRJMOD}/Resistencias.pretty")(options "")(descr ""))
   (lib (name "Arduino nano large pads")(type "KiCad")(uri "${KIPRJMOD}/Arduino nano large pads.pretty")(options "")(descr ""))
+  (lib (name "USB-Marcos")(type "KiCad")(uri "${KIPRJMOD}/USB-Marcos.pretty")(options "")(descr ""))
+  (lib (name "PinSockets")(type "KiCad")(uri "${KIPRJMOD}/PinSockets.pretty")(options "")(descr ""))
 )
